@@ -1,3 +1,5 @@
+import ContactForm from './components/ContactForm';
+
 import Image from 'next/image';
 import MobileMenu from './components/MobileMenu';
 import EmailLink from './components/EmailLink';
@@ -65,6 +67,16 @@ const projects = [
     href: 'https://github.com/Uchendu130617/bluegreen-app',
     linkLabel: 'View on GitHub'
   },
+  // {
+  //   number: '07',
+  //   category: 'DATABASES · CLOUD NETWORKING · SECURITY',
+  //   title: 'Kubernetes & PostgreSQL on AWS RDS',
+  //   description: 'Connected a Kubernetes-hosted application environment to a private Amazon RDS PostgreSQL database, using Kubernetes Secrets for application credentials and validating network connectivity.',
+  //   stack: ['Amazon RDS', 'PostgreSQL', 'Kubernetes Secrets', 'VPC Networking', 'TLS'],
+  //   outcome: 'Demonstrates private database connectivity, credential injection and practical SQL validation.',
+  //   href: 'https://github.com/Uchendu130617/bluegreen-app',
+  //   linkLabel: 'View on GitHub'
+  // }
   {
     number: '07',
     category: 'DATABASES · CLOUD NETWORKING · SECURITY',
@@ -74,8 +86,19 @@ const projects = [
     outcome: 'Demonstrates private database connectivity, credential injection and practical SQL validation.',
     href: 'https://github.com/Uchendu130617/bluegreen-app',
     linkLabel: 'View on GitHub'
+  },
+  {
+    number: '08',
+    category: 'AWS · LINUX · MONITORING · OBSERVABILITY',
+    title: 'Infrastructure Monitoring with Prometheus and Grafana',
+    description: 'Implemented an AWS EC2-based monitoring environment on Ubuntu 24.04 to observe a Node.js application and Linux server performance. Instrumented application metrics with prom-client, configured Node Exporter to expose system metrics, and used Prometheus to scrape and store metrics for visualization in Grafana dashboards.',
+    stack: ['AWS EC2', 'Ubuntu 24.04', 'Prometheus', 'Grafana', 'Node Exporter', 'Node.js', 'Express', 'prom-client'],
+    outcome: 'Demonstrates application instrumentation, infrastructure metrics collection, PromQL queries and real-time performance visualization.',
+    href: 'https://medium.com/@ucheeke75/monitoring-with-prometheus-and-grafana-74e778f5f11f',
+    linkLabel: 'Read case study'
   }
 ];
+
 
 const technicalArticles = [
   {
@@ -147,7 +170,64 @@ export default function Home() {
 
       <section className="statement-section"><div className="section-wrap statement-inner"><span className="statement-mark">“</span><p>Good infrastructure should make delivering great software <span>more predictable, secure and repeatable.</span></p><div className="statement-signature">UCHENDU KALU <span>— CLOUD & DEVOPS ENGINEER</span></div></div></section>
 
-      <section className="section-wrap contact-section" id="contact"><div className="section-label"><span>04</span> / GET IN TOUCH</div><div className="contact-grid"><div><h2>Let&apos;s build<br /><span>something solid.</span></h2><p>I&apos;m open to conversations about remote opportunities, cloud infrastructure, DevOps projects and collaboration.</p></div><div className="contact-panel"><span className="contact-kicker">HAVE A PROJECT OR OPPORTUNITY?</span><EmailLink className="contact-email">ucheeke75@gmail.com <span>↗</span></EmailLink><div className="contact-links"><a href="https://www.linkedin.com/in/uchendu-kalu-51a93735a/" target="_blank" rel="noreferrer">LINKEDIN ↗</a><a href="https://github.com/Uchendu130617" target="_blank" rel="noreferrer">GITHUB ↗</a></div></div></div></section>
+      {/* <section className="section-wrap contact-section" id="contact"><div className="section-label"><span>04</span> / GET IN TOUCH</div><div className="contact-grid"><div><h2>Let&apos;s build<br /><span>something solid.</span></h2><p>I&apos;m open to conversations about remote opportunities, cloud infrastructure, DevOps projects and collaboration.</p></div><div className="contact-panel"><span className="contact-kicker">HAVE A PROJECT OR OPPORTUNITY?</span><EmailLink className="contact-email">ucheeke75@gmail.com <span>↗</span></EmailLink><div className="contact-links"><a href="https://www.linkedin.com/in/uchendu-kalu-51a93735a/" target="_blank" rel="noreferrer">LINKEDIN ↗</a><a href="https://github.com/Uchendu130617" target="_blank" rel="noreferrer">GITHUB ↗</a></div></div></div></section> */}
+
+
+<section className="section-wrap contact-section" id="contact">
+  <div className="section-label">
+    <span>04</span> / GET IN TOUCH
+  </div>
+
+  <div className="contact-grid">
+    <div>
+      {/* <h2>Let's build<br /><span>something solid.</span></h2> */}
+      <h2>Let&apos;s build<br /><span>something solid.</span></h2>
+      <p>
+        {/* I'm open to conversations about remote opportunities, */}
+        I&apos;m open to conversations about remote opportunities,
+        cloud infrastructure, DevOps projects and collaboration.
+        Send me a message or connect through your preferred platform.
+      </p>
+    </div>
+
+    <div className="contact-panel">
+      <span className="contact-kicker">HAVE A PROJECT OR OPPORTUNITY?</span>
+
+      <ContactForm />
+
+      <EmailLink className="contact-email">
+        ucheeke75@gmail.com <span>↗</span>
+      </EmailLink>
+
+      <div className="contact-links">
+        <a
+          href="https://wa.me/2349079399993?text=Hello%2C%20I%20visited%20your%20portfolio%20and%20would%20like%20to%20discuss%20a%20professional%20opportunity."
+          target="_blank"
+          rel="noreferrer"
+        >
+          WHATSAPP ↗
+        </a>
+
+        <a
+          href="https://www.linkedin.com/in/uchendu-kalu-51a93735a/"
+          target="_blank"
+          rel="noreferrer"
+        >
+          LINKEDIN ↗
+        </a>
+
+        <a
+          href="https://github.com/Uchendu130617"
+          target="_blank"
+          rel="noreferrer"
+        >
+          GITHUB ↗
+        </a>
+      </div>
+    </div>
+  </div>
+</section>
+
 
       <footer className="site-footer"><a className="brand" href="#home"><span className="brand-mark">R</span><span>REUKAL<span className="brand-dot">.</span></span></a><span>© {new Date().getFullYear()} UCHENDU KALU. BUILT WITH PURPOSE.</span><a href="#home">BACK TO TOP ↑</a></footer>
     </main>

@@ -87,3 +87,119 @@
   .hero-portrait { object-position: center 25%; }
   .hero-photo-caption { left: 13px; bottom: 13px; font-size: 8px; }
 }
+
+/* Contact form and WhatsApp integration */
+
+.contact-form {
+  display: grid;
+  gap: 16px;
+  margin-top: 25px;
+}
+
+.contact-form-field {
+  display: grid;
+  gap: 8px;
+}
+
+.contact-form-field label {
+  font-family: var(--mono);
+  font-size: 9px;
+  letter-spacing: .08em;
+  color: #b8c8d9;
+}
+
+.contact-form-field input,
+.contact-form-field textarea {
+  width: 100%;
+  padding: 13px 14px;
+  background: #0b1320;
+  border: 1px solid var(--line);
+  border-radius: 0;
+  color: var(--text);
+  font-family: var(--sans);
+  font-size: 12px;
+  outline: none;
+  transition: border-color .2s ease;
+}
+
+.contact-form-field input:focus,
+.contact-form-field textarea:focus {
+  border-color: var(--blue);
+}
+
+.contact-form-field input::placeholder,
+.contact-form-field textarea::placeholder {
+  color: #73859b;
+}
+
+.contact-form-field textarea {
+  resize: vertical;
+  min-height: 120px;
+  line-height: 1.7;
+}
+
+.contact-submit {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 15px 17px;
+  background: var(--blue);
+  border: 0;
+  color: #07111e;
+  font-family: var(--sans);
+  font-size: 12px;
+  font-weight: 800;
+  cursor: pointer;
+  transition: background .2s ease;
+}
+
+.contact-submit:hover {
+  background: var(--cyan);
+}
+
+.contact-submit:disabled {
+  opacity: .65;
+  cursor: not-allowed;
+}
+
+.contact-submit span {
+  font-size: 17px;
+}
+
+.contact-form-status {
+  min-height: 18px;
+  margin: 0;
+  font-size: 11px;
+  line-height: 1.7;
+  color: var(--cyan);
+}
+
+.contact-honeypot {
+  position: absolute;
+  left: -9999px;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+}
+
+.contact-links {
+  flex-wrap: wrap;
+  row-gap: 14px;
+}
+
+@media (max-width: 560px) {
+  .contact-form {
+    gap: 14px;
+  }
+
+  .contact-form-field input,
+  .contact-form-field textarea {
+    font-size: 16px;
+  }
+
+  .contact-links {
+    gap: 18px;
+  }
+}
+
